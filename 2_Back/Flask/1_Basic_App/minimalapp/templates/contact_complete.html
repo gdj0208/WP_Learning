@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Name</title>
+        <link
+            ref="stylesheet"
+            href="{{ url_for('static', filename='style.css') }}"
+        />
+        <!-- 다음과 같음 <link reol="stylesheet" href="/static/style.css" />  -->
+    </head>
+
+    <body>
+        <h2>문의 완료</h2>
+
+        {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        <ul>
+            {% for message in messaeges %}
+            <li>{{ message }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% endwith %}
+    </body>
+</html>

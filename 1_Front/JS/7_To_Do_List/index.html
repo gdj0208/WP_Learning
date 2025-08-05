@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <h2 id = "clock"></h2>
+
+        <div id = "brainrot">
+            <span></span>
+            <span ></span>
+        </div>
+
+        <form id="login-form">
+            <input type = "text" placeholder="Username" required maxlength="15">
+            <button id="logInButton">Log in</button>
+        </form>
+
+        <from id="greeting" class = "hidden">
+            <h1 id = "welcome">test</h1>
+            <button id="logOutButton">Log out</button>
+
+
+            <form id = "todo-form">
+                <input type = "text" placeholder="Write todo list">
+            </form>
+            <ul id="todo-list"></ul>
+        </from>
+
+        <script src ="JS/greeting.js"></script>
+        <script src ="JS/clock.js"></script>
+        <script src ="JS/ToDo.js"></script>
+    </body>
+</html>
